@@ -30,7 +30,7 @@ jobs:
           mkdir _site
           cp index.html app.js favicon.svg _site/
           touch _site/.nojekyll
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: _site
       - id: deployment
